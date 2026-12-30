@@ -32,12 +32,12 @@ Average freight cost per shipment:
 | Ocean | $12,733 |
 | Air charter | $21,052 |
 
-Ocean shipments are also much heavier than air shipments on average, so this table does not mean that ocean is the more expensive way to send the same goods.
+Ocean shipments are also much heavier than air shipments on average, so this table does not show that ocean costs more. For shipments of similar weight, ocean usually costs less than air.
 
 ## Limits
 
 - 4,126 records have no freight amount and 3,952 have no weight. They are left out of the cost and weight charts.
-- Weight and freight cost are only weakly linked (correlation 0.23), so weight alone does not explain the cost.
+- Heavier shipments usually cost more, but not always. The simple correlation is only 0.23 because a few extremely heavy records distort it. Comparing ranks gives 0.74.
 - The charts show patterns, not causes. The data does not say why a shipment was late.
 
 ## Run it
